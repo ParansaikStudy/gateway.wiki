@@ -7,6 +7,6 @@
 * **Backend Stack**
     * [[Spring Boot 4.x, JDK 25]]
     * [[JPA]]
-    * [[QueryDSL 활용법]]
+    * [[QueryDSL]]
 * **Etc**
     * [[TEST sample]]
