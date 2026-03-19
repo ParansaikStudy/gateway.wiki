@@ -6,7 +6,7 @@
     * [[Project Architecture]]
 * **Backend Stack**
     * [[Spring Boot 4.x, JDK 25]]
-    * [[JPA 학습 기록]]
+    * [[JPA]]
     * [[QueryDSL 활용법]]
 * **Etc**
     * [[TEST sample]]
